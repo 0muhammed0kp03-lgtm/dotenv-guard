@@ -8,7 +8,7 @@
     ".": "./src/index.js"
   },
   "bin": {
-    "dotenv-guard": "./bin/dotenv-guard.js"
+    "dotenv-guard": "bin/dotenv-guard.js"
   },
   "files": [
     "bin/",
