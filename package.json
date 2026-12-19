@@ -1,0 +1,34 @@
+{
+  "name": "dotenv-guard",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI and library to validate .env files against .env.example schemas and catch common secret leaks.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "dotenv-guard": "./bin/dotenv-guard.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "node ./bin/dotenv-guard.js"
+  },
+  "keywords": [
+    "dotenv",
+    "env",
+    "validation",
+    "cli",
+    "security",
+    "developer-tools"
+  ],
+  "author": "Muhammed kp <0muhammed0kp03-lgtm@users.noreply.github.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/0muhammed0kp03-lgtm/dotenv-guard.git"
+  }
+}
