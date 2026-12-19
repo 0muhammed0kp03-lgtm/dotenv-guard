@@ -18,18 +18,26 @@ A zero-dependency Node.js CLI and library to validate `.env` files against `.env
 
 ## Installation
 
-Run directly from source or link globally:
+Run directly with `npx`:
+
+```bash
+npx dotenv-guard check
+```
+
+Or install globally / as a dev dependency:
+
+```bash
+npm install -g dotenv-guard
+# or
+npm install --save-dev dotenv-guard
+```
+
+Or run from source:
 
 ```bash
 git clone https://github.com/0muhammed0kp03-lgtm/dotenv-guard.git
 cd dotenv-guard
 npm link
-```
-
-Or run without installing globally:
-
-```bash
-node ./bin/dotenv-guard.js check
 ```
 
 ## Usage

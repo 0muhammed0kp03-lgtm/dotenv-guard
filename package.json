@@ -10,6 +10,12 @@
   "bin": {
     "dotenv-guard": "./bin/dotenv-guard.js"
   },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "test": "node --test test/*.test.js",
     "start": "node ./bin/dotenv-guard.js"
@@ -26,6 +32,10 @@
   "license": "MIT",
   "engines": {
     "node": ">=18.0.0"
+  },
+  "homepage": "https://github.com/0muhammed0kp03-lgtm/dotenv-guard#readme",
+  "bugs": {
+    "url": "https://github.com/0muhammed0kp03-lgtm/dotenv-guard/issues"
   },
   "repository": {
     "type": "git",
